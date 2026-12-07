@@ -1,7 +1,7 @@
 ---
 language:
 - en
-license: cc0-1.0
+- license: cc0-1.0
 
 tags:
 - 1dglg
